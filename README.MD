@@ -1,4 +1,4 @@
-# Haat — Full-Stack E-Commerce Platform
+# Shopora — Full-Stack E-Commerce Platform
 
 A full-stack e-commerce application with a customer storefront and an admin dashboard. Haat lets customers browse products, manage a cart, place orders, and track their purchases. Administrators can manage products, categories, and order statuses.
 

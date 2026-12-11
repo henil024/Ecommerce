@@ -9,7 +9,7 @@ import CategoryPills from "./CategoryPills.jsx";
 function Logo() {
   return (
     <Link to="/" className="flex shrink-0 items-baseline gap-0.5 font-display text-2xl font-extrabold tracking-tight text-ink">
-      haat
+      Shopora
       <span className="inline-block h-2 w-2 rounded-full bg-marigold" aria-hidden="true" />
     </Link>
   );
